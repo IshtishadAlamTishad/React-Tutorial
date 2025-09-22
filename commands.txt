@@ -7,3 +7,5 @@ npm install
 if any vulnerabilities then : npm audit fix --force
 
 .code
+
+run server : npm run dev
