@@ -1,0 +1,9 @@
+npm create vite@4.1.0 react-app
+
+
+cd react-app
+npm install
+
+if any vulnerabilities then : npm audit fix --force
+
+.code
